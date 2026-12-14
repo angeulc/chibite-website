@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CHIBITE — Ambil Satu, Mau Lagi!</title>
+<meta name="description" content="Kenali CHIBITE, camilan brownies chips berbahan rolled oat dan chia seed.">
+<style>
+:root {
+  --brown:#442719;
+  --dark:#29170f;
+  --cream:#fff9ef;
+  --caramel:#c98748;
+  --soft:#f2e5d2;
+}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;background:var(--cream);color:var(--brown)}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 7%;background:var(--cream);position:sticky;top:0;z-index:10}
+.logo{font-size:27px;font-weight:900;letter-spacing:2px}
+.logo span{color:var(--caramel)}
+nav{display:flex;gap:25px}
+nav a{color:var(--brown);text-decoration:none;font-size:14px;font-weight:bold}
+nav a:hover{color:var(--caramel)}
+.hero{padding:75px 8%;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;min-height:570px}
+.tag{color:#a56b35;font-weight:bold;letter-spacing:3px;font-size:12px}
+h1{font-size:clamp(45px,6vw,76px);line-height:1.05;margin:18px 0}
+h1 span{color:var(--caramel)}
+.hero p{font-size:17px;line-height:1.8;color:#765e4b;max-width:470px}
+.btn{display:inline-block;background:var(--brown);color:white;text-decoration:none;padding:15px 25px;border-radius:30px;font-weight:bold;margin-top:15px}
+.btn:hover{background:var(--caramel)}
+.visual{background:var(--soft);border-radius:45% 45% 25px 25px;padding:35px;text-align:center;min-height:360px;display:flex;align-items:center;justify-content:center}
+.snack{background:#4a291c;border-radius:18px;padding:35px 20px;color:#fff4df;transform:rotate(-5deg);box-shadow:12px 18px 30px #6a402833;max-width:290px;width:100%}
+.snack strong{display:block;font-size:37px;letter-spacing:3px}
+.snack small{letter-spacing:4px}
+.chips{font-size:42px;margin:25px 0}
+section{padding:75px 8%}
+.section-title{text-align:center;margin-bottom:40px}
+.section-title h2{font-size:35px;margin-bottom:10px}
+.section-title p{color:#8a715c}
+.about{background:#f2e5d2}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.about h2{font-size:38px}
+.about p{line-height:1.9;color:#765e4b}
+.product-card{max-width:400px;margin:auto;background:white;padding:30px;border-radius:25px;text-align:center;box-shadow:0 10px 35px #44271912}
+.product-art{background:var(--soft);padding:45px 15px;border-radius:18px;font-size:65px}
+.product-card h3{font-size:25px}
+.price{font-size:27px;font-weight:bold;color:#a56b35}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.feature{background:white;padding:28px;border-radius:20px;text-align:center}
+.feature .emoji{font-size:35px}
+.feature p{color:#806b59;line-height:1.7}
+.gallery{background:#f2e5d2}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.gallery-item{background:#e6d1b5;border-radius:18px;min-height:170px;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;font-size:18px;font-weight:bold}
+.contact{text-align:center;background:var(--brown);color:white}
+.contact p{color:#ead9c6;line-height:1.8}
+.contact .btn{background:var(--caramel)}
+footer{text-align:center;padding:25px;background:var(--dark);color:#ead9c6;font-size:13px}
+@media(max-width:700px){
+ header{padding:18px 5%;flex-wrap:wrap;gap:15px}
+ nav{gap:13px;flex-wrap:wrap}
+ nav a{font-size:12px}
+ .hero,.about-grid{grid-template-columns:1fr;padding:55px 7%}
+ .visual{min-height:300px}
+ .features{grid-template-columns:1fr}
+ .gallery-grid{grid-template-columns:1fr 1fr}
+ section{padding:60px 7%}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">CHI<span>BITE.</span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#product">Product</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div>
+    <div class="tag">A LITTLE BITE, A LOT OF DELIGHT</div>
+    <h1>Ambil Satu,<br><span>Mau Lagi!</span></h1>
+    <p>Kenalan dengan CHIBITE, brownies chips dengan perpaduan rolled oat, chia seed, cokelat, dan sentuhan keju yang bikin waktu ngemil semakin menyenangkan.</p>
+    <a class="btn" href="#product">Jelajahi Produk ↗</a>
+  </div>
+  <div class="visual">
+    <div class="snack">
+      <small>CHIA SEED</small>
+      <strong>CHIBITE</strong>
+      <div class="chips">🍫 🍪 🍫</div>
+      <small>OAT BROWNIES CHIPS</small>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="about-grid">
+    <div>
+      <div class="tag">OUR STORY</div>
+      <h2>Small Bite,<br>Big Happiness.</h2>
+    </div>
+    <div>
+      <p>CHIBITE (Chia Seed Bite) hadir sebagai inovasi camilan brownies chips yang memadukan rolled oat dan chia seed sebagai bahan utamanya. Produk ini dikembangkan dengan cita rasa cokelat dan keju serta pemanis gula aren.</p>
+      <p>Dengan bentuk yang praktis dan kemasan yang mudah dibawa, CHIBITE ingin menjadi teman camilan dalam berbagai aktivitas sehari-hari.</p>
+    </div>
+  </div>
+</section>
+
+<section id="product">
+  <div class="section-title">
+    <div class="tag">MEET OUR PRODUCT</div>
+    <h2>One Bite of Happiness</h2>
+    <p>Kenali camilan khas dari CHIBITE.</p>
+  </div>
+  <div class="product-card">
+    <div class="product-art">🍫</div>
+    <h3>CHIBITE Original</h3>
+    <p>Brownies chips oat dan chia seed dengan perpaduan rasa cokelat dan keju.</p>
+    <div class="price">Rp12.000</div>
+    <p>Berat bersih 60 gram</p>
+    <a class="btn" href="#contact">Pesan Produk</a>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">
+    <div class="tag">WHY CHIBITE?</div>
+    <h2>What's Special?</h2>
+    <p>Hal menarik yang bisa kamu temukan dalam CHIBITE.</p>
+  </div>
+  <div class="features">
+    <div class="feature"><div class="emoji">🌾</div><h3>Oat & Chia Seed</h3><p>Menggunakan rolled oat dan chia seed sebagai bahan utama.</p></div>
+    <div class="feature"><div class="emoji">🍫</div><h3>Chocolate & Cheese</h3><p>Perpaduan cita rasa cokelat dan sentuhan keju.</p></div>
+    <div class="feature"><div class="emoji">🤎</div><h3>Practical Packaging</h3><p>Kemasan standing pouch dengan zipper yang praktis.</p></div>
+  </div>
+</section>
+
+<section class="gallery">
+  <div class="section-title">
+    <div class="tag">OUR MOMENTS</div>
+    <h2>CHIBITE Gallery</h2>
+    <p>Ruang untuk mengenal lebih dekat perjalanan CHIBITE.</p>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-item">🍪<br>Our Product</div>
+    <div class="gallery-item">🌾<br>Our Ingredients</div>
+    <div class="gallery-item">🤎<br>Our Packaging</div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="tag">LET'S GET IN TOUCH</div>
+  <h2>Ready for a Little Bite?</h2>
+  <p>Ingin mencoba CHIBITE?<br>Hubungi kami dan dapatkan informasi pemesanan.</p>
+  <a class="btn" href="https://www.instagram.com/" target="_blank">Kunjungi Instagram ↗</a>
+</section>
+</main>
+
+<footer>
+  <strong>CHIBITE.</strong><br><br>
+  Ambil Satu, Mau Lagi!<br>
+  © 2026 CHIBITE. All Rights Reserved.
+</footer>
+
+</body>
+</html>
